@@ -1,0 +1,88 @@
+:root[customtitlebar][sizemode="normal"]:not([gtktiledwindow]) body {
+  border-top-left-radius: 8px !important;
+  border-top-right-radius: 8px !important;
+}
+
+#main-window[tabsintitlebar="true"]:not([extradragspace="true"]) #TabsToolbar > .toolbar-items {
+  opacity: 0;
+  pointer-events: none;
+}
+#main-window:not([tabsintitlebar="true"]) #TabsToolbar {
+    visibility: collapse !important;
+}
+#sidebar-box[sidebarcommand="treestyletab_piro_sakura_ne_jp-sidebar-action"] #sidebar-header {
+  display: none;
+}
+
+#sidebar-splitter {
+    width: 3px !important;
+}
+
+#sidebar-container {
+    display: none !important;
+}
+
+#sidebar-main {
+	padding-left: 5px;
+    margin-left: -5px;
+    display: none;
+}
+
+#sidebar-main > sidebar-main:nth-child(1) {
+	display: none;
+}
+
+#sidebar-box {
+    margin-left: 6px;
+	margin-buttom: -5px;
+    padding-top: 2px;
+    padding-left: 0px;
+}
+
+#sidebar-panel-header {
+	display: none;
+}
+
+#sidebar, #sidebar-header, .sidebar-panel {
+    border-radius: 0px !important;
+    border: none !important;
+    box-shadow: none !important;
+    outline: none !important;
+    background: transparent !important;
+}
+
+#webext-panels-browser {
+    border-radius: 6px;
+}
+
+.tab {
+  margin-left: 1px;
+  margin-right: 1px;
+ }
+
+ #tabbar {
+	background: var(--bg-color) !important;
+ }
+
+
+/* 当处于扩展页面时，隐藏整个身份和权限信息盒 */
+#identity-box.extensionPage {
+    display: none !important;
+}
+
+#context-sendimage,
+#context-sendaudio,
+#context-sendviedo {
+  display: none !important;
+}
+
+#context-sendpagetodevice,
+#context-sep-sendpagetodevice,
+#context-sendlinktodevice,
+#context-sep-sendlinktodevice,
+#context_sendTabToDevice,
+#context_sendTabToDevice_separator,
+#pageAction-panel-sendToDevice {
+    display: none !important;
+}
+
