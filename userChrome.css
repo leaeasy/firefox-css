@@ -5,6 +5,38 @@
 
 /** Add your custom styles below **********************************************/
 
+/* 缩小窗口和网页内容底部的圆角 */
+:root[customtitlebar][sizemode="normal"]:not([gtktiledwindow]) body,
+#tabbrowser-tabbox {
+  border-bottom-left-radius: 1px !important;
+  border-bottom-right-radius: 1px !important;
+}
+
+/* 去除网页内容区域左上角的圆角 */
+#tabbrowser-tabbox,
+#tabbrowser-tabpanels .browserContainer {
+  border-top-left-radius: 0 !important;
+}
+
+/* 侧边栏外观，对应浏览器工具箱中调整的内联样式 */
+#sidebar-box {
+  --sidebar-box-start-start-radius: 0 !important;
+  --sidebar-box-start-end-radius: 0 !important;
+  padding-inline-start: unset !important;
+  background: transparent !important;
+  border-radius: 0 !important;
+  margin: 0 0 2px 2px !important;
+  color: var(--chrome-content-separator-color);
+  /* padding-block-end: 0; */
+  border: var(--border-width) solid var(--chrome-content-separator-color);
+  /* border-block-end: none; */
+}
+
+/* 去除 Tree Style Tab 内容容器顶部和底部的圆角 */
+#sidebar-box[sidebarcommand="treestyletab_piro_sakura_ne_jp-sidebar-action"] :is(#sidebar, .sidebar-browser-stack, #webext-panels-browser) {
+  border-radius: 0 !important;
+}
+
 /* Enable option to edit bookmark URLs under Add Bookmark (blue star) menu */
 /*
 .editBMPanel_locationRow {
