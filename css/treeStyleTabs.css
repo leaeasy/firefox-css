@@ -15,7 +15,7 @@
 }
 
 #sidebar-splitter {
-    width: 1px !important;
+    width: 2px !important;
 }
 
 #sidebar-container {
@@ -37,6 +37,7 @@
 	margin-buttom: -5px;
     padding-top: 2px;
     padding-left: 0px;
+    border-color: transparent;
 }
 
 #sidebar-panel-header {
@@ -52,7 +53,7 @@
 }
 
 #webext-panels-browser {
-    border-radius: 6px;
+    border-radius: 0px !important;
 }
 
 .tab {

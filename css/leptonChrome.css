@@ -8488,9 +8488,6 @@
     --uc-autohide-fullscreen-sidebar-speed: 1s;
     --uc-autohide-sidebar-delay: 600ms; /* Wait 0.6s before hiding sidebar */
   }
-  #sidebar-splitter {
-    display: none !important;
-  }
 }
 @media -moz-pref("userChrome.sidebar.overlap") or -moz-pref("userChrome.autohide.sidebar") {
   #sidebar-box {

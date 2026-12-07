@@ -24,11 +24,12 @@
   --sidebar-box-start-end-radius: 0 !important;
   padding-inline-start: unset !important;
   background: transparent !important;
+  border: transparent !important;
   border-radius: 0 !important;
   margin: 0 0 2px 2px !important;
   color: var(--chrome-content-separator-color);
   /* padding-block-end: 0; */
-  border: var(--border-width) solid var(--chrome-content-separator-color);
+  #border: var(--border-width) solid var(--chrome-content-separator-color);
   /* border-block-end: none; */
 }
 
